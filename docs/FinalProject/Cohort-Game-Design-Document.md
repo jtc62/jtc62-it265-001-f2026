@@ -72,8 +72,7 @@ The economy of this game has multiple values, such as Health, Armor, Actions, Or
 The ArmyBuilder scene is the loadout builder for each player and displays the roster of units and available equipment choices, as well as their descriptions of what they do. It also shows what has been currently selected. After both players select their loadouts, they are then taken to the UnitDeployment scene in which they get to place their units on the field, still being able to access the information on what each unit does in case they forgot or need a refresher. After that, the players are finally taken to the Combat scene in which the two players fight off against each other using their Unit actions and Equipment.
 
 ### Game Options
-
-What are the options and how do they affect gameplay and mechanics?
+So far, there are no alternate options in the current build, although a proposed option from playtesters is the addition of a gamemode with 6 Rank slots instead of the default 4.
 
 ### Replay and Savings
 There are currently no implementations to Saves between games as it is meant to be played in one complete session with another player. Replay can be achieved after a player wins a game.
