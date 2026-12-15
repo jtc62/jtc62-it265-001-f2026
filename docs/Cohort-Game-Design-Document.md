@@ -6,6 +6,11 @@
 
 ## Overview
 
+### Links
+- Playable Game: 
+- Source Repository: 
+- Recorded Gameplay: 
+
 ### Game Concept
 I wanted the title of the game to represent the gameplay which revolves around controlling a squadron of soldiers that you personally chose. In this case, I went with the word "Cohort" instead of something like "Squad" (a game by that name already exists), "Platoon" seems too big a scale.
 
@@ -29,7 +34,6 @@ The look and feel of the game is supposed to be a military theme in which the pl
 Each player controls a squadron of units that will be deployed onto a field consisting of 4 Spaces called [Ranks]. [Ranks] on the field are numbered 1-4, scaling upward depending on what side each player is on, visualized below:
 
 Player 1 4-3-2-1 |CENTER| 1-2-3-4 Player 2
-
 
 Units will take 1-3 [Ranks], depending on Unit Type and strength. Players will choose as many Units that can fit onto their side of the field. For example, a player may choose four [Infantry] type Units that take up one [Rank] each, while another may choose a [Vehicle] that takes up 2 [Rank]s, along with two [Infantry] units. Although, this may be expanded to 6 Ranks at the suggestion of playtesters.
 
@@ -55,27 +59,24 @@ What are the rules to the game, both implicit and explicit.  This is the model o
 Since this game happens in a 2D space and combat is turn based, there are no physics components in the game.
 
 #### Movement
-
+Since this is a card-based game, movement only occurs a player's side of the field in which they can shift their units around to different positions.
 
 #### Objects
-
-How to pick them up and move them?
+Other than the Equipment cards, there are no other Objects. Since these are cards, they are only held in a player's hand and can only be used or discarded as a form of interaction.
 
 #### Actions
 
-including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
+WiP: including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
 
 #### Combat
 
-If there is combat or even conflict, how is this specifically modeled?
+WiP: If there is combat or even conflict, how is this specifically modeled?
 
 #### Economy
-
-What is the economy of the game? How does it work?
+The economy of this game has multiple values, such as Health, Armor, Actions, Orders, and Equipment. Although I'd say that the most important economy parts of the game are the Actions and Orders, as they permit which Unit is allowed to act during that phase, and Orders are a powerful energy resource that can turn the tide of the battle if used correctly, such as using an Order to fire an Anti-Tank Launcher at a Vehicle instead of using the Order to heal a unit, or vice versa. Most game-changing moves are focused around these Orders, so it's important to know when to use them and when to save them.
 
 #### Screen Flow
-
-A graphical description of how each screen is related to every other and a description of the purpose of each screen.
+The ArmyBuilder scene is the loadout builder for each player and displays the roster of units and available equipment choices, as well as their descriptions of what they do. It also shows what has been currently selected. After both players select their loadouts, they are then taken to the UnitDeployment scene in which they get to place their units on the field, still being able to access the information on what each unit does in case they forgot or need a refresher. After that, the players are finally taken to the Combat scene in which the two players fight off against each other using their Unit actions and Equipment.
 
 ### Game Options
 
@@ -84,60 +85,65 @@ What are the options and how do they affect gameplay and mechanics?
 Replaying and Saving.
 
 ### Replay and Savings
+WiP: 
 
 ### Cheats and Easter Eggs
+WiP: 
 
 ## The Story, Setting, and Character
 
 ### Story and Narrative
 
-Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.
+WiP: Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.
 
 ### Game World
+WiP: 
 
 #### General look and feel of the World
+WiP: 
 
 #### Areas
 
-including the general description and physical characteristics as well as how it relates to the rest of the world (what levels use it, how it connects to other areas).
+WiP: including the general description and physical characteristics as well as how it relates to the rest of the world (what levels use it, how it connects to other areas).
 
 ### Characters
 
-Each character should include the back story, personality, appearance, animations, abilities, relevance to the story and relationship to other characters.
+WiP: Each character should include the back story, personality, appearance, animations, abilities, relevance to the story and relationship to other characters.
 
 ## Levels
 
 ### Playing Levels
 
-Each level should include a synopsis, the required introductory material (and how it is provided), the objectives, and the details of what happens in the level.  Depending on the game, this may include the physical description of the map, the critical path that the player needs to take, and what encounters are important or incidental.
+WiP: Each level should include a synopsis, the required introductory material (and how it is provided), the objectives, and the details of what happens in the level.  Depending on the game, this may include the physical description of the map, the critical path that the player needs to take, and what encounters are important or incidental.
 
 ### Training level
-
+WiP: 
 ## Interface
 
 ### Visual System
 
-If you have a HUD, what is on it?  What menus are you displaying? What is the camera model?
+WiP: If you have a HUD, what is on it?  What menus are you displaying? What is the camera model?
 
 ### Control System
 
-How does the game player control the game?   What are the specific commands?
+WiP: How does the game player control the game?   What are the specific commands?
 
 ### Audio, Music, Sound Effects
+WiP: 
 
 ### Help System
+WiP: 
 
 ## Artificial Intelligence
 
 ### Opponent and Enemy AI
 
-The active opponent that plays against the game player and therefore requires strategic decision making.
+WiP: The active opponent that plays against the game player and therefore requires strategic decision making.
 
 ### Non-combat and Friendly Characters
-
+WiP: 
 ### Support AI
-
-Player and Collision Detection, Path-finding.
+WiP: Player and Collision Detection, Path-finding.
 
 ## Technical
 
@@ -148,9 +154,8 @@ Intended for play on PC
 Unity 2D
 
 ### Network requirements
-
+WiP: 
 ## Game Art
-
-Key assets, how they are being developed.  Intended style.
+WiP: Key assets, how they are being developed.  Intended style.
 
 Source: [cs.unc.edu](http://wwwx.cs.unc.edu/Courses/comp585-s11/585GameDesignDocumentTemplate.docx)
