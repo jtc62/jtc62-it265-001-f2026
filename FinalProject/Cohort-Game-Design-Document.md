@@ -6,11 +6,6 @@
 
 ## Overview
 
-### Links
-- Playable Game: 
-- Source Repository: https://github.com/jtc62/jtc62-it265-001-f2026.git
-- Recorded Gameplay: 
-
 ### Game Concept
 I wanted the title of the game to represent the gameplay which revolves around controlling a squadron of soldiers that you personally chose. In this case, I went with the word "Cohort" instead of something like "Squad" (a game by that name already exists), "Platoon" seems too big a scale.
 
