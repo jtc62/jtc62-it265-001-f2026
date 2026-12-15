@@ -60,8 +60,7 @@ Since this is a card-based game, movement only occurs a player's side of the fie
 Other than the Equipment cards, there are no other Objects. Since these are cards, they are only held in a player's hand and can only be used or discarded as a form of interaction.
 
 #### Actions
-
-WiP: including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
+Players mainly use buttons to select units and equipment during the ArmyBuilder scene, to place units in the UnitDeployment scene, and to select which units to attack with and which units to attack during the combat scene. Players may also hover their mouse over certain Unit buttons for more information.
 
 #### Combat
 Combat is Turn-based between two players in which players act in turns per phase. Each unit can perform an action at least once per Phase depending on the specific Unit. After a unit has acted, remove an Action from the Unit, and then the opponent gets to act with one of their Units. After a unit has no more Actions, it cannot act for the rest of the Phase. A Phase ends when both players' units have no more action tokens. Upon Phase ending, both players' units regain all of their actions back. At the beginning of each phase, each player draws 2 equipment cards randomly from the 6 equipment loadout that they formed initially, as well as gaining 2 Orders (energy) by default, this can be increased/decreased with certain Units or Equipment.
