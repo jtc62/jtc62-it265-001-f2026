@@ -8,7 +8,7 @@
 
 ### Links
 - Playable Game: 
-- Source Repository: 
+- Source Repository: https://github.com/jtc62/jtc62-it265-001-f2026.git
 - Recorded Gameplay: 
 
 ### Game Concept
