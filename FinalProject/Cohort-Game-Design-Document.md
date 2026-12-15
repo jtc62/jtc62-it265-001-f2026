@@ -69,8 +69,8 @@ Other than the Equipment cards, there are no other Objects. Since these are card
 WiP: including whatever switches and buttons, are used, interacting with objects, and what means of communication are used.
 
 #### Combat
+Combat is Turn-based between two players in which players act in turns per phase. Each unit can perform an action at least once per Phase depending on the specific Unit. After a unit has acted, remove an Action from the Unit, and then the opponent gets to act with one of their Units. After a unit has no more Actions, it cannot act for the rest of the Phase. A Phase ends when both players' units have no more action tokens. Upon Phase ending, both players' units regain all of their actions back. At the beginning of each phase, each player draws 2 equipment cards randomly from the 6 equipment loadout that they formed initially, as well as gaining 2 Orders (energy) by default, this can be increased/decreased with certain Units or Equipment.
 
-WiP: If there is combat or even conflict, how is this specifically modeled?
 
 #### Economy
 The economy of this game has multiple values, such as Health, Armor, Actions, Orders, and Equipment. Although I'd say that the most important economy parts of the game are the Actions and Orders, as they permit which Unit is allowed to act during that phase, and Orders are a powerful energy resource that can turn the tide of the battle if used correctly, such as using an Order to fire an Anti-Tank Launcher at a Vehicle instead of using the Order to heal a unit, or vice versa. Most game-changing moves are focused around these Orders, so it's important to know when to use them and when to save them.
@@ -85,10 +85,10 @@ What are the options and how do they affect gameplay and mechanics?
 Replaying and Saving.
 
 ### Replay and Savings
-WiP: 
+There are currently no implementations to Saves between games as it is meant to be played in one complete session with another player. Replay can be achieved after a player wins a game.
 
 ### Cheats and Easter Eggs
-WiP: 
+There are currently no implemented Cheats or Easter Eggs in the game.
 
 ## The Story, Setting, and Character
 
