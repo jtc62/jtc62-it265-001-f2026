@@ -65,7 +65,6 @@ Players mainly use buttons to select units and equipment during the ArmyBuilder 
 #### Combat
 Combat is Turn-based between two players in which players act in turns per phase. Each unit can perform an action at least once per Phase depending on the specific Unit. After a unit has acted, remove an Action from the Unit, and then the opponent gets to act with one of their Units. After a unit has no more Actions, it cannot act for the rest of the Phase. A Phase ends when both players' units have no more action tokens. Upon Phase ending, both players' units regain all of their actions back. At the beginning of each phase, each player draws 2 equipment cards randomly from the 6 equipment loadout that they formed initially, as well as gaining 2 Orders (energy) by default, this can be increased/decreased with certain Units or Equipment.
 
-
 #### Economy
 The economy of this game has multiple values, such as Health, Armor, Actions, Orders, and Equipment. Although I'd say that the most important economy parts of the game are the Actions and Orders, as they permit which Unit is allowed to act during that phase, and Orders are a powerful energy resource that can turn the tide of the battle if used correctly, such as using an Order to fire an Anti-Tank Launcher at a Vehicle instead of using the Order to heal a unit, or vice versa. Most game-changing moves are focused around these Orders, so it's important to know when to use them and when to save them.
 
@@ -76,8 +75,6 @@ The ArmyBuilder scene is the loadout builder for each player and displays the ro
 
 What are the options and how do they affect gameplay and mechanics?
 
-Replaying and Saving.
-
 ### Replay and Savings
 There are currently no implementations to Saves between games as it is meant to be played in one complete session with another player. Replay can be achieved after a player wins a game.
 
@@ -87,57 +84,52 @@ There are currently no implemented Cheats or Easter Eggs in the game.
 ## The Story, Setting, and Character
 
 ### Story and Narrative
-
-WiP: Includes back story, plot elements, game progression, and cut scenes.  Cut scenes descriptions include the actors, the setting, and the storyboard or script.
+As of now, there currently is no clear Story and Narrative for the game outside of the original idea that the two players are rival Mercenary factions fighting for territory.
 
 ### Game World
-WiP: 
+Like previously stated, there is currently no outside world building save for the original premise of the game.
 
 #### General look and feel of the World
-WiP: 
+The "world" should feel serious as the game is taking place in a military setting.
 
 #### Areas
-
-WiP: including the general description and physical characteristics as well as how it relates to the rest of the world (what levels use it, how it connects to other areas).
+Save for the play area and pre-combat Scenes, which is mainly UI, there are currently no other areas in the world.
 
 ### Characters
-
-WiP: Each character should include the back story, personality, appearance, animations, abilities, relevance to the story and relationship to other characters.
+Units in this game aren't given any names or backstories, as the emotion I want to invoke is that of a Commander leading their hand picked squadron to victory, forging a story of their own through battle.
 
 ## Levels
 
 ### Playing Levels
-
-WiP: Each level should include a synopsis, the required introductory material (and how it is provided), the objectives, and the details of what happens in the level.  Depending on the game, this may include the physical description of the map, the critical path that the player needs to take, and what encounters are important or incidental.
+There are no "levels" per say, only what occurs during a play session.
 
 ### Training level
-WiP: 
+N/A in this build of the game.
+
 ## Interface
 
 ### Visual System
-
-WiP: If you have a HUD, what is on it?  What menus are you displaying? What is the camera model?
+Cohort uses 2D Unity and therefore relies on UI elements like Panels to display Unit information such as their actions, their health values, and the number of actions they have remaining in the current phase.
 
 ### Control System
-
-WiP: How does the game player control the game?   What are the specific commands?
+The player controls the game when it is their Turn, in which they will select either a Unit or a piece of Equipment they have and then choose to use it on an enemy Unit of their selection.
 
 ### Audio, Music, Sound Effects
-WiP: 
+N/A in this build of the game.
 
 ### Help System
-WiP: 
+N/A in this build of the game
 
 ## Artificial Intelligence
 
 ### Opponent and Enemy AI
-
-WiP: The active opponent that plays against the game player and therefore requires strategic decision making.
+The Opponent in this game is an enemy player, so there is no AI.
 
 ### Non-combat and Friendly Characters
-WiP: 
+The Opponent in this game is an enemy player, so there is no AI.
+
 ### Support AI
-WiP: Player and Collision Detection, Path-finding.
+The Opponent in this game is an enemy player, so there is no AI.
 
 ## Technical
 
@@ -149,7 +141,8 @@ Unity 2D
 
 ### Network requirements
 WiP: 
+
 ## Game Art
-WiP: Key assets, how they are being developed.  Intended style.
+Mainly Stock Images and Placeholder Imgs from the Internet
 
 Source: [cs.unc.edu](http://wwwx.cs.unc.edu/Courses/comp585-s11/585GameDesignDocumentTemplate.docx)
