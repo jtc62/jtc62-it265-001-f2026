@@ -6,6 +6,11 @@
 
 ## Overview
 
+## Links:
+- Playable Game: https://moonlitaria.itch.io/cohort
+- Source Repository: https://github.com/jtc62/jtc62-it265-001-f2026/tree/main/docs/FinalProject
+- Presentation and Instructions: https://docs.google.com/presentation/d/1y7gNLwf7fn-aOoWo1RalnOVoSpr8qNt7uZPikiwjxQ8/edit
+
 ### Game Concept
 I wanted the title of the game to represent the gameplay which revolves around controlling a squadron of soldiers that you personally chose. In this case, I went with the word "Cohort" instead of something like "Squad" (a game by that name already exists), "Platoon" seems too big a scale.
 
