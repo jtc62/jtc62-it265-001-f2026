@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ab05a392897d054eab7199731d16d9c, type: 3}
+  m_Name: Combat Engineers
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Combat Engineers (WiP)
+  description: 'UNIT ACTION - (WiP) Field Repair: Spend [1 ACTION TOKEN] to remove
+    1 [Shred Token] from a friendly Unit.
+
+
+    ORDER - (WiP) Demolition Order: Spend
+    [2 ORDERs and 1 ACTION TOKEN] to remove one Equipment from the opponent''s hand.'
+  portrait: {fileID: 0}
+  slotsRequired: 1
+  unitType: 0
+  maxHP: 10
+  actionPerPhase: 1
+  armor: 0
+  availableActions:
+  - actionName: Open Fire
+    actionCost: 1
+    orderCost: 0
+    description: ' Spend [1 ACTION TOKEN] to deal 2 Damage to an Enemy Unit in any
+      [Rank].'
+    actionType: 0
+    damage: 2
+    healing: 0
+    armorShred: 0
+    rankMin: 1
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
+  - actionName: First Aid (WiP)
+    actionCost: 0
+    orderCost: 1
+    description: Spend 1 [ORDER] token to heal 1 [Damage] from an [Infantry] Unit
+    actionType: 4
+    damage: 0
+    healing: 1
+    armorShred: 0
+    rankMin: 1
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 1
+  - actionName: Field Repair (WiP)
+    actionCost: 1
+    orderCost: 0
+    description: Spend [1 ACTION TOKEN] to remove 1 [Shred Token] from a friendly
+      Unit.
+    actionType: 4
+    damage: 0
+    healing: 0
+    armorShred: 1
+    rankMin: 1
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 1
+    isHealAction: 1
+  - actionName: Demolition Order (WiP)
+    actionCost: 2
+    orderCost: 1
+    description: Spend [2 ORDERs and 1 ACTION TOKEN] to remove one Equipment from
+      the opponent's hand.
+    actionType: 3
+    damage: 0
+    healing: 0
+    armorShred: 0
+    rankMin: 1
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0

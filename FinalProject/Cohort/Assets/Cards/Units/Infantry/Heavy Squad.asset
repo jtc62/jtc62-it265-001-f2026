@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ab05a392897d054eab7199731d16d9c, type: 3}
+  m_Name: Heavy Squad
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Heavy Squad
+  description: 'UNIT ACTION - Barrage: Spend [1 ACTION TOKEN] to deal 2 Damage to
+    [Ranks 2-3].
+
+
+    ORDER - Sabotage: Spend [1 ORDER and 1 ACTION TOKEN] to [Shred]
+    2 Armor from one Enemy Unit in [Ranks 3 - 4] and deal 4 Damage after.'
+  portrait: {fileID: 0}
+  slotsRequired: 1
+  unitType: 0
+  maxHP: 14
+  actionPerPhase: 1
+  armor: 0
+  availableActions:
+  - actionName: Open Fire
+    actionCost: 1
+    orderCost: 0
+    description: Spend [1 ACTION TOKEN] to deal 2 Damage to an Enemy Unit in any
+      [Rank].
+    actionType: 0
+    damage: 2
+    healing: 0
+    armorShred: 0
+    rankMin: 1
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
+  - actionName: First Aid (WiP)
+    actionCost: 0
+    orderCost: 1
+    description: Spend 1 [ORDER] token to heal 1 [Damage] from an [Infantry] Unit
+    actionType: 4
+    damage: 0
+    healing: 1
+    armorShred: 0
+    rankMin: 1
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 1
+  - actionName: Barrage
+    actionCost: 1
+    orderCost: 0
+    description: Spend [1 ACTION TOKEN] to deal 2 Damage to [Ranks 2-3].
+    actionType: 1
+    damage: 2
+    healing: 0
+    armorShred: 0
+    rankMin: 2
+    rankMax: 3
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
+  - actionName: Sabotage
+    actionCost: 1
+    orderCost: 1
+    description: Spend [1 ORDER and 1 ACTION TOKEN] to [Shred] 2 Armor from one Enemy
+      Unit in [Ranks 3 - 4] and deal 4 Damage after
+    actionType: 0
+    damage: 4
+    healing: 0
+    armorShred: 2
+    rankMin: 3
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0

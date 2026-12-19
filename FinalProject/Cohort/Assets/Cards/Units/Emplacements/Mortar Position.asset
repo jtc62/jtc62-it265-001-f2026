@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ab05a392897d054eab7199731d16d9c, type: 3}
+  m_Name: Mortar Position
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Mortar Position
+  description: 'UNIT ACTION - Fire Mission: Spend [1 ACTION TOKEN] to deal 2 Damage
+    to one Enemy Unit in [Ranks 2-4].
+
+
+    ORDER - Fire for Effect: Spend [1 ORDER
+    and 1 ACTION TOKEN] to deal 4 Damage to units in [Ranks 2-3], Shreds 2 [Armor].'
+  portrait: {fileID: 0}
+  slotsRequired: 1
+  unitType: 2
+  maxHP: 10
+  actionPerPhase: 1
+  armor: 1
+  availableActions:
+  - actionName: Lockdown
+    actionCost: 1
+    orderCost: 0
+    description: Spend [1 ACTION TOKEN] to deal 2 damage to all Enemy Units in [Ranks
+      3-4].
+    actionType: 2
+    damage: 2
+    healing: 0
+    armorShred: 0
+    rankMin: 3
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
+  - actionName: Fire Mission
+    actionCost: 1
+    orderCost: 0
+    description: Spend [1 ACTION TOKEN] to deal 3 Damage to one Enemy Unit in [Ranks
+      2-4].
+    actionType: 0
+    damage: 3
+    healing: 0
+    armorShred: 0
+    rankMin: 2
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
+  - actionName: Fire for Effect
+    actionCost: 1
+    orderCost: 1
+    description: Spend [1 ORDER and 1 ACTION TOKEN] to deal 4 Damage to  units in
+      [Ranks 2-3], Shreds 2 [Armor].
+    actionType: 1
+    damage: 4
+    healing: 0
+    armorShred: 2
+    rankMin: 2
+    rankMax: 3
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0

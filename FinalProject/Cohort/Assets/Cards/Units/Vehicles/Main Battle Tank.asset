@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ab05a392897d054eab7199731d16d9c, type: 3}
+  m_Name: Main Battle Tank
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  unitName: Main Battle Tank
+  description: 'UNIT ACTION - Coaxial Gun: Spend [1 ACTION TOKEN] to deal 3 Damage
+    to one Enemy Unit in [Ranks 1 - 3].
+
+
+    ORDER - Main Cannon: Spend [2 ORDER
+    and 1 ACTION TOKEN] to attack one Enemy Unit in [Ranks 2 - 4], dealing 8 Damage
+    to [Armored] units, 5 damage otherwise.'
+  portrait: {fileID: 0}
+  slotsRequired: 3
+  unitType: 1
+  maxHP: 30
+  actionPerPhase: 2
+  armor: 5
+  availableActions:
+  - actionName: Ram
+    actionCost: 1
+    orderCost: 0
+    description: Spend [1 ACTION TOKEN] to deal 2 Damage to all Enemy Units in [Ranks
+      1 -2].
+    actionType: 1
+    damage: 2
+    healing: 0
+    armorShred: 0
+    rankMin: 1
+    rankMax: 2
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
+  - actionName: Coaxial Gun
+    actionCost: 1
+    orderCost: 0
+    description: Spend [1 ACTION TOKEN] to deal 3 Damage to one Enemy Unit in [Ranks
+      1 - 3].
+    actionType: 0
+    damage: 3
+    healing: 0
+    armorShred: 0
+    rankMin: 1
+    rankMax: 3
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
+  - actionName: Main Cannon
+    actionCost: 2
+    orderCost: 1
+    description: Spend [2 ORDER and 1 ACTION TOKEN] to attack one Enemy Unit in [Ranks
+      2 - 4], dealing 8 Damage to [Armored] units, 5 damage otherwise.
+    actionType: 0
+    damage: 8
+    healing: 0
+    armorShred: 0
+    rankMin: 2
+    rankMax: 4
+    ignoreArmor: 0
+    healTargetType: 0
+    isHealAction: 0
